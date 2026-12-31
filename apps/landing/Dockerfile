@@ -8,7 +8,7 @@
 # same image works for prod and preview — the deploy supplies URLs via
 # compose env.
 
-FROM node:24.15.0-alpine@sha256:d1b3b4da11eefd5941e7f0b9cf17783fc99d9c6fc34884a665f40a06dbdfc94f
+FROM node:24.24.0-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
 WORKDIR /app
 RUN addgroup -S app && adduser -S app -G app
 
